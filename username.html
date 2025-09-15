@@ -1,0 +1,48 @@
+<style>
+#div1{
+    text-align: center;
+    margin-top: 30%;
+    font-size: 300%;
+}
+body {
+      background-image: url("d:\pexels-umkreisel-app-956999.jpg");
+      background-size: cover;   
+      background-position: center; 
+      background-repeat: no-repeat; 
+      height: 100vh; 
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+</style>
+<body >
+   
+
+<div id="div1">
+    <h1 id="h1">Login</h1>
+    <input id="username" placeholder="username"><br>
+    <input id="password" placeholder="password" type="password"><br>
+    <button id="button">Login</button>
+</div>
+</body>
+
+<script>
+    var username = document.getElementById("username");
+    var password = document.getElementById("password");
+    var loginbtn = document.getElementById("button");
+
+    function validate() {
+        var userbaneinput = username.value;  
+        var passinput = password.value;
+
+        if (userbaneinput == "Anand" && passinput == "1234") {
+        
+            window.location.href =  "///C:/Users/anand%20prasad/Desktop/clientscript/clientscript.js/my%20website/day%202.html"
+        } else {
+            alert("Invalid Username or Password");
+        }
+    }
+
+    
+    loginbtn.addEventListener("click", validate);
+</script>

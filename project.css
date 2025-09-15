@@ -1,0 +1,170 @@
+html{
+    display: inline;
+}
+*{
+    padding: 0%;
+    margin: 0px;
+
+}
+
+ul{
+    display: inline;
+}
+li{
+    margin-left: 250px;
+    transition: cubic-bezier(0.215, 0.610, 0.355, 1);
+    display: inline-block;
+
+
+}
+
+ nav{
+    background-color: black;
+    color: antiquewhite;
+    padding: 15PX;
+ }
+ li:hover{
+    color: aqua;
+    cursor: pointer;
+    transform: scale(1.1);
+ }
+ .head:hover{
+    color: rgb(5, 238, 207);
+    cursor: pointer;
+ }
+ .summary:hover{
+    color: aqua;
+ }
+ .sammary{
+   font-size: 100px;
+   height: 200px;
+ }
+ .summary.dp{
+    
+    
+    color: rgb(3, 245, 184);
+   
+    font-style: italic;
+    
+    
+    display:inline;
+    
+    align-items: center;
+    
+ }
+ .a{
+     display: inline;
+    
+    border-radius: 200px;
+    height: 200px;
+    width: 200px;
+    transition: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+
+ }
+ .b{
+     display: inline;
+    
+    border-radius: 200px;
+    height: 200px;
+    width: 200px;
+    transition: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+
+ }
+ .c{
+     display: inline;
+    
+    border-radius: 200px;
+    height: 200px;
+    width: 200px;
+    transition: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+ }
+ .d{
+     display: inline;
+    
+    border-radius: 200px;
+    height: 200px;
+    width: 200px;
+    transition: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+ }
+ 
+ .a:hover,.b:hover,.c:hover,.d:hover{
+    transform: scale(1.1);
+ }
+ 
+ .dp{
+    display: inline;
+     border-radius: 300px;
+    height: 50px;
+    width: 50px;
+    
+    vertical-align: top;
+    
+    
+    
+ }
+ .three:hover,.five:hover,.four:hover,.one:hover,.seven:hover{
+color: indianred;
+cursor: pointer;
+
+ }
+ 
+ p{
+    margin-left: 50px;
+    padding-right: 70px;
+    
+  font-size: 20px;
+ }
+ .one,.four,.five,.seven{
+    display: inline-block;
+    vertical-align: top;
+    margin:20px
+
+ }
+ body{
+    background-color:rgb(176, 173, 171);
+ }
+ .nine{
+    display: inline-block;
+    float: right;
+    margin-right: 20px;
+    text-align: center;
+    
+ }
+ .f{
+    height: 100px;
+    width: 300px;
+ }
+ .g{
+    display: block;
+ }
+.two{
+   width: 400px;
+   height: 200px;
+}
+
+
+.heading{
+   display: inline;
+   font-size: 100;
+}
+.sum{
+display: inline;
+   font-size: 250px;
+}
+.ten{
+   background-color: white;
+   display:inline-block;
+   width: 100%;
+   height: 120px;
+
+
+}
+h2{
+   margin-left: 30%;
+   color: black;
+   margin-top: 20px;
+}

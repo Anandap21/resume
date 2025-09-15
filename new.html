@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+     
+    </head>
+    <style>
+        body{
+            background-color: antiquewhite;
+        }
+        .div1{
+            left: 50%;
+            background-color: aliceblue;
+        }
+        .div2{
+            margin-left: 40%;
+            display: inline;
+            font-size: 200%;
+        }
+        .div3{
+            font-size: 200%;
+            display: inline;
+            margin-left: 10px;
+        }
+        .div4{
+            display:inline-block;
+            font-size: 150%;
+            margin-left: 50%;
+            color: grey;
+        }
+        .div6,.div9,.div12{
+            background-color:darkolivegreen;
+            display: inline;
+            font-size: 600%;
+            background: rgba(0,0, 255, 0.5);
+            border-radius: 20px;
+        }
+        .div7,.div13{
+            display: inline;
+            margin-left: 20%;
+        }
+        #one,#two,#three{
+            display: inline;
+            font-size: 400%;
+
+        }
+        .div5,.div11{
+            border-radius: 30px;
+            margin: 30px;
+            background-color: azure;
+            margin-right: 40%;
+        }
+        .PARA1,.para2,.para3{
+            text-align: center;
+            display: inline;
+        }
+        .div10{
+            display: inline;
+        }
+        #div16{
+            text-align: center;
+        }
+        #div15{
+            font-size: 300%;
+        }
+       
+        
+        
+        
+
+        <
+    </style>
+    <body>
+        <header>
+            <div class="div1">
+                <div class="div2">🎵⚽📚</div>
+                <div class="div3">Anand-My hobbies</div><br>
+                <div class="div4">
+                    <ul>
+                        <li>singing</li>
+                        <li>football</li>
+                        <li>reading books</li>
+                    </ul>
+                    <a href="C:\Users\anand prasad\Desktop\clientscript\clientscript.js\my website\day 2.html">
+<p id="p2"> 🏠HOME</p>
+</a>
+                </div>
+            </div>
+        </header>
+                <div class="div5">
+                    <div class="div6">🎤</div>
+                    <div class="div7">
+                        <h1 id="one">singing</h1><br>
+                        <p CLASS="PARA1"> I  practice vocal exercises, learn melodies, and sometimes record short covers.
+</p>
+                    </div>
+                </div>
+                    <div class="=div8" style="background-color: white"  >
+                        <div class="div9">
+                            ⚽
+                        </div>
+                        <div class="div10">
+                            <h1 id="two">Football</h1><br>
+                            <p class="para2">I play matches with friends, practice dribbling and shooting drills.</p>
+                        </div>
+
+                    </div>
+                     <div class="div11">
+                    <div class="div12">📚</div>
+                    <div class="div13">
+                        <h1 id="three">reading books</h1><br>
+                        <p CLASS="PARA3"> I like fiction, non-fiction, and short technical books to learn new skills.
+</p>
+                    </div>
+                </div>
+                <div id="div16">
+                <h1 id="four">Suggest me a book name</h1>
+    <input id="int1" placeholder="Enter the book name">
+    <button onclick="addBook()">Add</button>
+
+    <div id="div15"></div>
+                </div>
+
+    <script>
+        function addBook() {
+            var input = document.getElementById("int1");
+            var bookName = input.value.trim();
+
+            if (bookName === "") {
+                alert("Please enter a book name!");
+                return;
+            }
+            var bookDiv = document.createElement("div");
+            bookDiv.className = "bookBox";
+            bookDiv.textContent = bookName;
+            let delBtn = document.createElement("button");
+            delBtn.textContent = "Delete";
+            delBtn.onclick = function () {
+                bookDiv.remove();
+            };
+            bookDiv.appendChild(delBtn);
+            document.getElementById("div15").appendChild(bookDiv);
+
+           
+        }
+    </script>
+                       
+
+                        
+
+                    </script>
+
+
+                </div>
+
+                
+
+            
+            
+        
+    </body>
+</html>
